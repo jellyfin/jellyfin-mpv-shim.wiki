@@ -7,6 +7,7 @@ There are three main ways you can get logs:
 ## Logging to Disk
 
 To obtain full application logs, you'll need to enable logging. If your player works, you can do this through the menu. Open the menu by pressing `c` or using the navigation controls on your phone. Navigate to `Player Preferences` and enable logging to disk:
+
 ![Set "Write Logs to File" to True.](https://raw.githubusercontent.com/iwalton3/mpv-shim-misc-docs/master/images/menu-write-logs.png)
 
 If you are unable to launch the player, you'll need to enable logging using the config file. To find the config file, use the path corresponding to your platform:
