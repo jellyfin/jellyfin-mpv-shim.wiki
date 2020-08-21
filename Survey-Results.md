@@ -160,7 +160,7 @@ You can rebind most keybinds through the config file.
 
 > gnome-appindicator support?
 
-The systray icon is supported through the `pystray` library, which implements appindicator. As far as I know GNOME has [*completely removed*](https://bugzilla.gnome.org/show_bug.cgi?id=785956) appindicator and requires plugins for integration now.
+The systray icon is supported through the `pystray` library, which implements appindicator. As far as I know GNOME has [*completely removed*](https://bugzilla.gnome.org/show_bug.cgi?id=785956) appindicator and requires plugins for integration now. The flatpak version also had appindicator broken for a while, but it has been fixed.
 
 > PLEASE add Google Drive integration
 
