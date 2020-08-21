@@ -268,7 +268,7 @@ I added an option in 1.8.0 to disable MPV binding to media key shortcuts, which 
 
 > pystray/systray icon doesn't work at all for me with latest Fedora and wayland :(
 
-Are you using GNOME? I heard they [removed support](https://bugzilla.gnome.org/show_bug.cgi?id=785956) for appindicator.
+Note that appindicators in Flatpak were broken until recently. Try updating. If you are using GNOME, I heard they [removed support](https://bugzilla.gnome.org/show_bug.cgi?id=785956) for appindicator.
 
 > Mirror mode can't display non English characters (Windows 10)
 
