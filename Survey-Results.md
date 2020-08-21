@@ -160,7 +160,9 @@ You can rebind most keybinds through the config file.
 
 > gnome-appindicator support?
 
-The systray icon is supported through the `pystray` library, which implements appindicator. As far as I know GNOME has [*completely removed*](https://bugzilla.gnome.org/show_bug.cgi?id=785956) appindicator and requires plugins for integration now. The flatpak version also had appindicator broken for a while, but it has been fixed.
+The systray icon is supported through the `pystray` library, which implements appindicator. As far as I know GNOME has [*completely removed*](https://bugzilla.gnome.org/show_bug.cgi?id=785956) appindicator and requires plugins for integration now.
+
+Update: The flatpak version also had appindicator broken for a while, but it has been fixed for some environments. Some GNOME instances still fail with Flatpak and not the PIP version even if you have a plugin that adds systray support.
 
 > PLEASE add Google Drive integration
 
@@ -268,7 +270,9 @@ I added an option in 1.8.0 to disable MPV binding to media key shortcuts, which 
 
 > pystray/systray icon doesn't work at all for me with latest Fedora and wayland :(
 
-Note that appindicators in Flatpak were broken until recently. Try updating. If you are using GNOME, I heard they [removed support](https://bugzilla.gnome.org/show_bug.cgi?id=785956) for appindicator.
+If you are using GNOME, I heard they [removed support](https://bugzilla.gnome.org/show_bug.cgi?id=785956) for appindicator.
+
+Update: The flatpak version also had appindicator broken for a while, but it has been fixed for some environments. Some GNOME instances still fail with Flatpak and not the PIP version even if you have a plugin that adds systray support.
 
 > Mirror mode can't display non English characters (Windows 10)
 
