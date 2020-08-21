@@ -301,3 +301,7 @@ Depending on the nature of this, it could be an MPV issue. I'd need logs with MP
 > I can only switch audio tracks, when video transcoding is enabled on the server.
 
 So you can't switch audio tracks if video transcoding is *not* enabled. I'd need logs with MPV diagnostics for this one.
+
+# Raw Data
+
+[You can view the raw data (minus contact info) here.](https://docs.google.com/spreadsheets/d/1Q-k09LHScQo-NolHRG4zWIHCvF3rAMqA4BTLIMTyK7c/edit)
