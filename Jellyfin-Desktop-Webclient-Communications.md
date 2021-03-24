@@ -45,6 +45,17 @@ Please note that websocket forwarding is not working in 1.10.0, but is in master
 
 ## POST `/mpv_shim_message`
 
+This is sent to the MPV player. Send an object to this in the form of:
+```json
+{
+    "name": "websocket event name",
+    "payload": "{websocket event payload}"
+}
+```
+This is sent to the Jellyfin server. Note that the value of `payload` is an object and not a string.
+
+## POST `/mpv_shim_wsmessage`
+
 Send an object to this in the form of:
 ```json
 {
