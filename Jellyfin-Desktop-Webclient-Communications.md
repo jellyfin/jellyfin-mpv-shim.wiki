@@ -41,6 +41,9 @@ websocket event (only some are forwarded). A `dest` value of `player` means it i
 session object, similar to what would be returned from the Jellyfin server for remote
 session control. Again this endpoint requires an empty object (`{}`).
 
+Please note that websocket forwarding is not working in 1.10.0, but is in master.
+You may want to add additional websocket events to forward to the code.
+
 ## POST `/mpv_shim_message`
 
 Send an object to this in the form of:
