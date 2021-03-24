@@ -59,7 +59,7 @@ Send an empty object (`{}`) to this to close all active sessions.
 ## POST `/mpv_shim_syncplay_join`
 
 Trigger the client to join a SyncPlay group by sending an object with the SyncPlay group id:
-```
+```json
 {
     "GroupId": "group id"
 }
