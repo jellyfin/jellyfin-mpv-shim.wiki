@@ -37,9 +37,9 @@ This will return a 500 error if it fails or a 200 for a success.
 Poll this for events that would normally come from the websocket. It will return an empty
 object `{}` if no event occurs within 5 seconds. If it does return an object, the `dest`
 flag will indicate what type of event it is. A `dest` value of `ws` means it is a forwarded
-websocket event (only some are forwarded). A `dest` value of `player` means it is a player
-session object, similar to what would be returned from the Jellyfin server for remote
-session control. Again this endpoint requires an empty object (`{}`).
+websocket event. A `dest` value of `player` means it is a player session object, similar
+to what would be returned from the Jellyfin server for remote session control. Again
+this endpoint requires an empty object (`{}`).
 
 Please note that websocket forwarding is not working in 1.10.0, but is in master.
 
