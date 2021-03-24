@@ -60,7 +60,8 @@ This is sent to the Jellyfin server. Send an object to this in the form of:
 ```json
 {
     "name": "websocket event name",
-    "payload": "{websocket event payload}"
+    "payload": "{websocket event payload}",
+    "ServerId": "server uuid"
 }
 ```
 Note that the value of `payload` is an object and not a string.
