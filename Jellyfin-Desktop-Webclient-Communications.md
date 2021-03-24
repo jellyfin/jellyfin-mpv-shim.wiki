@@ -52,11 +52,11 @@ This is sent to the MPV player. Send an object to this in the form of:
     "payload": "{websocket event payload}"
 }
 ```
-This is sent to the Jellyfin server. Note that the value of `payload` is an object and not a string.
+Note that the value of `payload` is an object and not a string.
 
 ## POST `/mpv_shim_wsmessage`
 
-Send an object to this in the form of:
+This is sent to the Jellyfin server. Send an object to this in the form of:
 ```json
 {
     "name": "websocket event name",
