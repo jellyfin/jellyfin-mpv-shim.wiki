@@ -1,3 +1,5 @@
+**This API has been removed!**
+
 The new MPV Shim webclient communications API works as follows:
 
 You MUST specify a `Content-Type` of `application/json; charset=UTF-8` EXACTLY. (This prevents CSRF.)
